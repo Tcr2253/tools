@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "title": "仓库代码搜索工具指引",
+  "description": "展示仓库代码搜索工具的具体地址并提供一键复制，附功能简介与访问步骤。该工具支持上传 Git 平台导出的 ZIP，在浏览器本地完成编码识别与通配符全文搜索。本页仅作地址指引，不跳转、不嵌入、不联网、不收集信息。",
+  "version": "1.0.0",
+  "author": "Tcr2253",
+  "entry": "index.html",
+  "tags": ["文本处理"],
+  "offline": true,
+  "compliance": {
+    "declared": true,
+    "statement": "本工具及其全部文件、代码与内容均符合中国大陆现行法律法规及监管要求，不侵犯任何第三方合法权益。"
+  },
+  "files": ["index.html", "tool.json"]
+}
