@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "title": "立体几何 3D 查看器",
+  "description": "复制内置提示词发给任意 AI，把返回的 GeoGebra 3D 指令粘贴进来，即可本地生成交互式高中立体几何模型：拖拽旋转、缩放平移、动点动画、坐标轴与轨迹，全程离线，不上传任何数据。",
+  "version": "1.0.0",
+  "author": "Tcr2253",
+  "entry": "index.html",
+  "tags": ["数学计算", "学习记忆"],
+  "offline": true,
+  "compliance": {
+    "declared": true,
+    "statement": "本工具及其全部文件、代码与内容均符合中国大陆现行法律法规及监管要求，不侵犯任何第三方合法权益。"
+  },
+  "files": ["index.html"]
+}
