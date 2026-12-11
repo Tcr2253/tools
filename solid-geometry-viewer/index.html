@@ -721,7 +721,7 @@ function intersectSpecs(A,B){
     if(Math.abs(det)<1e-15) throw new Error('两直线平行，无交点');
     var b1=vdot(u,r),b2=vdot(w,r);
     var p1=vadd(la.a,vmul(u,(b1*a22-b2*a12)/det));
-    var p2=vadd(lb.a,vmul(w,(a11*b2-a12*b1)/det));
+    var p2=vadd(lb.a,vmul(w,(a12*b1-a11*b2)/det));
     var mx=Math.max(Math.abs(la.a.x),Math.abs(la.a.y),Math.abs(la.a.z),Math.abs(lb.a.x),Math.abs(lb.a.y),Math.abs(lb.a.z),1);
     if(vdist(p1,p2)<=mx*1e-6) return {kind:'point',pos:p1};
     throw new Error('两直线异面，无交点');
