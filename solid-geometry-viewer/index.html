@@ -2031,7 +2031,7 @@ function doRender(){
     while(wl.firstChild) wl.removeChild(wl.firstChild);
     for(var wi=0;wi<Math.min(pr.warns.length,80);wi++){
       var li=document.createElement('li');
-      li.textContent=(pr.warns[wi].line?('第 '+pr.warns[wi].line+' 行：':'')+pr.warns[wi].msg;
+      li.textContent=(pr.warns[wi].line?('第 '+pr.warns[wi].line+' 行：'):'')+pr.warns[wi].msg;
       wl.appendChild(li);
     }
     ui.objList.textContent='—';
@@ -2080,7 +2080,7 @@ function updateDiag(env){
   }
   for(i=0;i<all.length;i++){
     var li=document.createElement('li');
-    li.textContent=(all[i].line?('第 '+all[i].line+' 行：':'')+all[i].msg;
+    li.textContent=(all[i].line?('第 '+all[i].line+' 行：'):'')+all[i].msg;
     wl.appendChild(li);
   }
   ui.objList.textContent=names.length?names.join('、'):'—';
